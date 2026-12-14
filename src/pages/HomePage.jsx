@@ -281,7 +281,7 @@ export default function HomePage({ onNavigate }) {
         <div className="nb-section-header">
           <span className="nb-label">ACTIVE 5-MEMBER CONTENT REVIEW BOARD</span>
           <div className="nb-section-header-line" />
-          <span className="nb-label" style={{ color: 'rgba(0,0,0,0.4)', whiteSpace: 'nowrap' }}>STUDENT ADVISORY PANEL</span>
+          <span className="nb-label" style={{ color: 'rgba(0,0,0,0.4)', whiteSpace: 'nowrap' }}>ADVISORY PANEL</span>
         </div>
 
         {/* 5-column board grid */}
