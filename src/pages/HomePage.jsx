@@ -2,7 +2,7 @@ import { ArrowRight } from 'lucide-react';
 
 const BOARD_MEMBERS = [
   { role: 'Editor-in-Chief & Publisher', name: 'Afsal Ahmed S',   dept: 'Dept. of CSE, SJIT', tag: 'EIC',  filled: true  },
-  { role: 'Lead Technical Reviewer',    name: '[Friend 1 Name]',  dept: 'Dept. of CSE, SJIT', tag: 'LTR',  filled: false },
+  { role: 'Board Editorial Advisor',    name: 'Vasimullah Khan', tag: 'LTR',  filled: false },
   { role: 'Systems Architecture Editor', name: '[Friend 2 Name]', dept: 'Dept. of CSE, SJIT', tag: 'SAE',  filled: false },
   { role: 'Ecosystem Distribution Lead', name: '[Friend 3 Name]', dept: 'Dept. of CSE, SJIT', tag: 'EDL',  filled: false },
   { role: 'Operations Coordinator',     name: '[Friend 4 Name]',  dept: 'Dept. of CSE, SJIT', tag: 'OC',   filled: false },
